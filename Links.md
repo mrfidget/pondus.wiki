@@ -3,4 +3,4 @@
 * [ELK on Docker](https://logz.io/blog/elk-stack-on-docker/)
 * [Bootstrap Minty](https://bootswatch.com/minty/)
 * [Nginx on Docker](https://hub.docker.com/_/nginx/)
-* [https://www.brandonbarnett.io/blog/2018/05/accessing-environment-variables-from-a-webpack-bundle-in-a-docker-container/](Shell envs)
+* [Envs passing via sh](https://www.brandonbarnett.io/blog/2018/05/accessing-environment-variables-from-a-webpack-bundle-in-a-docker-container/)
