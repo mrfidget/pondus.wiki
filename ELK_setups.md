@@ -1,4 +1,6 @@
-Runs with node e.g. 
+You need to have node installed in order to run the scripts in the ELK_setups folder. The config file allows to add the ELK host address
+
+A typical run would:
 
 `>>node .\index_delete.js`
 `STATUS: 200`
