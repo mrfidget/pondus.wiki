@@ -1,7 +1,6 @@
 * [Bootstrap Minty](https://bootswatch.com/minty/)
 * [Node HTTP mdule](https://flaviocopes.com/node-make-http-requests/)
 * [ELK on Docker](https://logz.io/blog/elk-stack-on-docker/)
-* [Bootstrap Minty](https://bootswatch.com/minty/)
 * [Nginx on Docker](https://hub.docker.com/_/nginx/)
 * [Envs passing via sh](https://www.brandonbarnett.io/blog/2018/05/accessing-environment-variables-from-a-webpack-bundle-in-a-docker-container/)
 * [Parsley form validator](http://parsleyjs.org/doc/index.html#usage-overview)
