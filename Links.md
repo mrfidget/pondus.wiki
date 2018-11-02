@@ -4,3 +4,4 @@
 * [Bootstrap Minty](https://bootswatch.com/minty/)
 * [Nginx on Docker](https://hub.docker.com/_/nginx/)
 * [Envs passing via sh](https://www.brandonbarnett.io/blog/2018/05/accessing-environment-variables-from-a-webpack-bundle-in-a-docker-container/)
+* [Parsley form validator](http://parsleyjs.org/doc/index.html#usage-overview)
